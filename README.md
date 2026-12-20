@@ -1,8 +1,14 @@
 # File Manager
 
+[Русская версия ↓](#на-русском)
+
 A Node.js interactive command-line file manager exercise. File operations can modify or remove data; use a disposable test directory.
 
-## Existing report
+## На русском
+
+Учебный интерактивный файловый менеджер для Node.js. Операции могут перемещать или удалять файлы: пробуй команды в отдельной тестовой папке. Ниже сохранён исходный отчёт.
+
+### Existing report / Исходный отчёт
 
 # Отчет
 ![5](https://github.com/user-attachments/assets/aa587245-62cb-4754-a114-740338f5545c)
